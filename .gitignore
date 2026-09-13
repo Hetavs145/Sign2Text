@@ -4,5 +4,12 @@ venv/
 __pycache__/
 *.pyc
 
+# Node / Web
+node_modules/
+web/node_modules/
+web/dist/
+web/.vercel/
+dist/
+
 # OS
 .DS_Store
